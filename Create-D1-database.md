@@ -17,3 +17,4 @@ STEP 3: Click on the database and create tables by clicking on create table butt
 STEP 4: Once the database is created. Update the wrangler.toml with the database id
 
 ![image](https://github.com/dheepak-rmn/sample-clouldflare-workers/assets/135533984/f5040186-b03e-4811-bad4-247a7fce11be)
+https://github.com/dheepak-rmn/sample-clouldflare-workers/blob/65aa59747151a6396f42943ba941a38645567b7c/wrangler.toml#L57
