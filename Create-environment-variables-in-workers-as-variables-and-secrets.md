@@ -18,3 +18,11 @@ STEP 4: Click on Variables(On side nav) > Add variable
 
 ![image](https://github.com/dheepak-rmn/sample-clouldflare-workers/assets/135533984/6f4ac615-a747-4aad-9c8b-88bf266bedf6)
 
+## Creating environment variable as secret
+
+To create an environment variable as secret follow STEP1 - STEP6 above.
+After that click on the Encrypt button which will encrypt the variable value.
+
+![image](https://github.com/dheepak-rmn/sample-clouldflare-workers/assets/135533984/189eb30c-d2e9-45b3-b1c9-acd627c15cc8)
+
+![image](https://github.com/dheepak-rmn/sample-clouldflare-workers/assets/135533984/260a8878-9ce5-48f8-b8a9-d0ed60db3865)
