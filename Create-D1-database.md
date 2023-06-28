@@ -10,6 +10,10 @@ STEP 2: Go to home page, Click on D1 > Create database
 
 _**Note: Database can also be created through wrangler CLI. Ref:https://developers.cloudflare.com/d1/get-started#2-create-a-database**_
 
-Step 3: Click on the database and create tables by clicking on create table button.
+STEP 3: Click on the database and create tables by clicking on create table button.
 
 ![image](https://github.com/dheepak-rmn/sample-clouldflare-workers/assets/135533984/0c94f6b8-e72a-425c-bd84-3f88255013ff)
+
+STEP 4: Once the database is created. Update the wrangler.toml with the database id
+
+![image](https://github.com/dheepak-rmn/sample-clouldflare-workers/assets/135533984/f5040186-b03e-4811-bad4-247a7fce11be)
